@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tribute to Our Teachers</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Playfair Display (Serif) & Lato (Sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Alma Mater</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content fade-in">
+            <h1>Our Respected Teachers</h1>
+            <p class="subtitle">Memories That Shaped Our Lives</p>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="section about">
+        <div class="container fade-in">
+            <p class="lead-text">
+                Education is not the filling of a pail, but the lighting of a fire. 
+                This digital memorial is a tribute to the dedicated souls who spent their years 
+                guiding us, correcting us, and believing in us long before we believed in ourselves.
+            </p>
+        </div>
+    </section>
+
+    <!-- Teachers Section -->
+    <section class="section teachers">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>The Mentors</h2>
+            </div>
+            <div class="grid-teachers">
+                <!-- Teacher 1 -->
+                <div class="card fade-in">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?ixlib=rb-4.0.3&auto=format&fit=crop&w=687&q=80" alt="Teacher Portrait">
+                    </div>
+                    <h3>Mrs. Eleanor Vance</h3>
+                    <p class="role">Mathematics</p>
+                    <p class="memory">"She taught us that logic is the foundation of creativity."</p>
+                </div>
+                <!-- Teacher 2 -->
+                <div class="card fade-in">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=688&q=80" alt="Teacher Portrait">
+                    </div>
+                    <h3>Mr. Arthur H.</h3>
+                    <p class="role">Literature</p>
+                    <p class="memory">"He showed us the world through the pages of a book."</p>
+                </div>
+                <!-- Teacher 3 -->
+                <div class="card fade-in">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=761&q=80" alt="Teacher Portrait">
+                    </div>
+                    <h3>Ms. Sarah Jenkins</h3>
+                    <p class="role">History</p>
+                    <p class="memory">"Her passion for the past made our future feel significant."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memories / Quotes Section -->
+    <section class="section memories">
+        <div class="container fade-in">
+            <blockquote>
+                "A good teacher is like a candle—it consumes itself to light the way for others."
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Classroom Moments</h2>
+            </div>
+            <div class="grid-gallery">
+                <div class="gallery-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=804&q=80" alt="Classroom">
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=722&q=80" alt="School">
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1427504746696-ea5abc71a3f2?ixlib=rb-4.0.3&auto=format&fit=crop&w=687&q=80" alt="Study">
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=750&q=80" alt="Graduation">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Developer Section -->
+    <section class="developer section">
+        <div class="container fade-in">
+            <div class="developer-card">
+                <img src="images/kakon.jpg" alt="Kakon Chandra Roy" class="developer-img">
+                <p class="developer-name">Developed By Kakon Chandra Roy</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container fade-in">
+            <p class="school-name">Dharmeswar Mohasha B/L High school</p>
+            <p class="year">Est. 1985 — Class of 2016 Reunion</p>
+            <p class="copyright">&copy; 2026 Memory Project</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
